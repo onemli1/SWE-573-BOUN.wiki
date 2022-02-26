@@ -1,1 +1,11 @@
 * A registration page should be included in the system.
+* The system must have a login page.
+* Credit hours cannot be purchased with money in the system.
+* For the initial login, the system will credit 5 hours.
+* User credentials will not be visible to the system administrator.
+* Any user will be able to be blocked by the system administrator.
+* Users will be allowed to change their passwords on their own.
+* Users will have the ability to delete their accounts.
+* Users will have the ability to log out.
+* The system will allow users to register.
+* To register, the system will require an email address, a username, a name, a surname, and a password.
